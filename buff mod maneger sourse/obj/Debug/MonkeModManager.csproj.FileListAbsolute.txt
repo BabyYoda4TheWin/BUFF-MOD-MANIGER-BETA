@@ -1,0 +1,6 @@
+C:\Users\BabyY\Downloads\MonkeModManager-2.7.2.2\MonkeModManager-2.7.2.2\obj\Debug\MonkeModManager.csproj.AssemblyReference.cache
+C:\Users\BabyY\Downloads\MonkeModManager-2.7.2.2\MonkeModManager-2.7.2.2\obj\Debug\MonkeModManager.BackupManager.resources
+C:\Users\BabyY\Downloads\MonkeModManager-2.7.2.2\MonkeModManager-2.7.2.2\obj\Debug\MonkeModManager.Form1.resources
+C:\Users\BabyY\Downloads\MonkeModManager-2.7.2.2\MonkeModManager-2.7.2.2\obj\Debug\MonkeModManager.Properties.Resources.resources
+C:\Users\BabyY\Downloads\MonkeModManager-2.7.2.2\MonkeModManager-2.7.2.2\obj\Debug\MonkeModManager.csproj.GenerateResource.cache
+C:\Users\BabyY\Downloads\MonkeModManager-2.7.2.2\MonkeModManager-2.7.2.2\obj\Debug\MonkeModManager.csproj.CoreCompileInputs.cache

@@ -1,0 +1,30 @@
+C:\Users\BabyY\Downloads\MonkeModManager-2.7.2.2\MonkeModManager-2.7.2.2\obj\Release\MonkeModManager.csproj.AssemblyReference.cache
+C:\Users\BabyY\Downloads\MonkeModManager-2.7.2.2\MonkeModManager-2.7.2.2\obj\Release\MonkeModManager.BackupManager.resources
+C:\Users\BabyY\Downloads\MonkeModManager-2.7.2.2\MonkeModManager-2.7.2.2\obj\Release\MonkeModManager.Form1.resources
+C:\Users\BabyY\Downloads\MonkeModManager-2.7.2.2\MonkeModManager-2.7.2.2\obj\Release\MonkeModManager.Properties.Resources.resources
+C:\Users\BabyY\Downloads\MonkeModManager-2.7.2.2\MonkeModManager-2.7.2.2\obj\Release\MonkeModManager.csproj.GenerateResource.cache
+C:\Users\BabyY\Downloads\MonkeModManager-2.7.2.2\MonkeModManager-2.7.2.2\obj\Release\MonkeModManager.csproj.CoreCompileInputs.cache
+C:\Users\BabyY\Downloads\MonkeModManager-2.7.2.2\MonkeModManager-2.7.2.2\bin\Release\buffmodmaneger.exe
+C:\Users\BabyY\Downloads\MonkeModManager-2.7.2.2\MonkeModManager-2.7.2.2\bin\Release\buffmodmaneger.pdb
+C:\Users\BabyY\Downloads\MonkeModManager-2.7.2.2\MonkeModManager-2.7.2.2\obj\Release\buffmodmaneger.exe
+C:\Users\BabyY\Downloads\MonkeModManager-2.7.2.2\MonkeModManager-2.7.2.2\obj\Release\buffmodmaneger.pdb
+C:\Users\BabyY\OneDrive\Documents\buff mod maneger project\MonkeModManager-2.7.2.2\bin\Release\buffmodmaneger.exe
+C:\Users\BabyY\OneDrive\Documents\buff mod maneger project\MonkeModManager-2.7.2.2\bin\Release\buffmodmaneger.pdb
+C:\Users\BabyY\OneDrive\Documents\buff mod maneger project\MonkeModManager-2.7.2.2\obj\Release\MonkeModManager.csproj.AssemblyReference.cache
+C:\Users\BabyY\OneDrive\Documents\buff mod maneger project\MonkeModManager-2.7.2.2\obj\Release\MonkeModManager.BackupManager.resources
+C:\Users\BabyY\OneDrive\Documents\buff mod maneger project\MonkeModManager-2.7.2.2\obj\Release\MonkeModManager.Form1.resources
+C:\Users\BabyY\OneDrive\Documents\buff mod maneger project\MonkeModManager-2.7.2.2\obj\Release\MonkeModManager.csproj.GenerateResource.cache
+C:\Users\BabyY\OneDrive\Documents\buff mod maneger project\MonkeModManager-2.7.2.2\obj\Release\MonkeModManager.csproj.CoreCompileInputs.cache
+C:\Users\BabyY\OneDrive\Documents\buff mod maneger project\MonkeModManager-2.7.2.2\obj\Release\buffmodmaneger.exe
+C:\Users\BabyY\OneDrive\Documents\buff mod maneger project\MonkeModManager-2.7.2.2\obj\Release\buffmodmaneger.pdb
+C:\Users\BabyY\OneDrive\Documents\buff mod maneger project\MonkeModManager-2.7.2.2\obj\Release\buffmodmaneger.Properties.Resources.resources
+C:\Users\BabyY\OneDrive\Documents\buff mod maneger project\buff mod maneger sourse\bin\Release\buffmodmaneger.exe
+C:\Users\BabyY\OneDrive\Documents\buff mod maneger project\buff mod maneger sourse\bin\Release\buffmodmaneger.pdb
+C:\Users\BabyY\OneDrive\Documents\buff mod maneger project\buff mod maneger sourse\obj\Release\MonkeModManager.csproj.AssemblyReference.cache
+C:\Users\BabyY\OneDrive\Documents\buff mod maneger project\buff mod maneger sourse\obj\Release\MonkeModManager.BackupManager.resources
+C:\Users\BabyY\OneDrive\Documents\buff mod maneger project\buff mod maneger sourse\obj\Release\MonkeModManager.Form1.resources
+C:\Users\BabyY\OneDrive\Documents\buff mod maneger project\buff mod maneger sourse\obj\Release\buffmodmaneger.Properties.Resources.resources
+C:\Users\BabyY\OneDrive\Documents\buff mod maneger project\buff mod maneger sourse\obj\Release\MonkeModManager.csproj.GenerateResource.cache
+C:\Users\BabyY\OneDrive\Documents\buff mod maneger project\buff mod maneger sourse\obj\Release\MonkeModManager.csproj.CoreCompileInputs.cache
+C:\Users\BabyY\OneDrive\Documents\buff mod maneger project\buff mod maneger sourse\obj\Release\buffmodmaneger.exe
+C:\Users\BabyY\OneDrive\Documents\buff mod maneger project\buff mod maneger sourse\obj\Release\buffmodmaneger.pdb

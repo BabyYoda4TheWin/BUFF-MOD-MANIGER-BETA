@@ -75,14 +75,24 @@
     "group": "Cosmetic",
     "download_url": "https://github.com/NgbatzYT/MonkeCosmetics/releases/latest/download/MonkeCosmetics.dll"
   },
+  // bunighusfei
   {
-    "name": "BingusNametags++",
+    "name": "BingusNametags++ bepinex 5",
     "author": "bingus",
-    "version": "1.9.0",
+    "version": "1.9.1",
     "git_path": "sirkingbinx/BingusNametagsPlusPlus",
     "group": "Cosmetic",
-    "download_url": "https://github.com/sirkingbinx/BingusNametagsPlusPlus/releases/latest/download/BingusNametagsPlusPlus.dll"
+    "download_url": "https://github.com/sirkingbinx/BingusNametagsPlusPlus/releases/latest/download/BingusNametagsPlusPlus.BepInEx5.dll"
   },
+  {
+    "name": "BingusNametags++ bepinex 6",
+    "author": "bingus",
+    "version": "1.9.1",
+    "git_path": "sirkingbinx/BingusNametagsPlusPlus",
+    "group": "Cosmetic",
+    "download_url": "https://github.com/sirkingbinx/BingusNametagsPlusPlus/releases/latest/download/BingusNametagsPlusPlus.BepInEx6.dll"
+  },
+  // bunighusfei
   {
     "name": "Bark",
     "author": "KyleTheScientist & Ngbatz",
@@ -152,7 +162,7 @@
    {
     "name": "hamburbur",
     "author": "hamburbur-org",
-    "version": "7.3.1",
+    "version": "7.7.0",
     "git_path": "hamburbur-org/hamburbur",
     "group": "illigal mods",
      "dependencies": [
@@ -206,10 +216,18 @@
   {
     "name": "iireborn",
     "author": "iimenu",
-    "version": "1.2.7",
+    "version": "1.3.0",
     "git_path": "iimenu/project",
     "group": "illigal mods",
     "download_url": "https://github.com/iimenu/project/releases/latest/download/ii.Reborn.dll"
+ },
+  {
+    "name": "ZlothYDances",
+    "author": "ZlothY29IQ",
+    "version": "1.3.0",
+    "git_path": "ZlothY29IQ/ZlothYDances",
+    "group": "Gameplay",
+    "download_url": "https://github.com/ZlothY29IQ/ZlothYDances/releases/latest/download/ZlothYDances.dll"
  },
   {
     "name": "GorillaCookieClickerFixed",
